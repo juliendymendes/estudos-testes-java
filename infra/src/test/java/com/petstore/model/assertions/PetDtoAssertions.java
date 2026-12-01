@@ -3,7 +3,7 @@ package com.petstore.model.assertions;
 import com.petstore.model.PetDto;
 import lombok.RequiredArgsConstructor;
 
-import static br.com.alura.marketplace.domain.entity.Produto.Status.AVAILABLE;
+import static com.petstore.model.PetDto.StatusEnum.AVAILABLE;
 import static br.com.alura.marketplace.domain.util.ReflectionUtil.afirmaQueOObjeto;
 import static lombok.AccessLevel.PRIVATE;
 import static org.assertj.core.api.Assertions.assertThat;
